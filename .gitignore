@@ -3,3 +3,5 @@ __pycache__/
 .venv/
 ~$*.docx
 docs/*.docx
+docs/modelo/
+docs/entregas/
