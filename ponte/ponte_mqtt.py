@@ -166,7 +166,25 @@ class Ponte:
             log("Ponte encerrada")
 
 
+def desligar_modo_selecao_do_console() -> None:
+    """No Windows, clicar na janela do cmd ativa a "Edição Rápida" e PAUSA o programa até apertar Esc.
+    Desligamos esse modo para a ponte nunca congelar durante a demonstração."""
+    if sys.platform != "win32":
+        return
+    try:
+        import ctypes
+
+        k32 = ctypes.windll.kernel32
+        h = k32.GetStdHandle(-10)  # STD_INPUT_HANDLE
+        modo = ctypes.c_uint32()
+        if k32.GetConsoleMode(h, ctypes.byref(modo)):
+            k32.SetConsoleMode(h, (modo.value & ~0x0040) | 0x0080)  # tira QUICK_EDIT, mantém EXTENDED_FLAGS
+    except Exception:
+        pass
+
+
 def main() -> None:
+    desligar_modo_selecao_do_console()
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--porta", default="COM3", help="porta serial do Arduino (ex.: COM3)")
     p.add_argument("--simulado", action="store_true", help="usa um Arduino simulado (teste sem hardware)")
