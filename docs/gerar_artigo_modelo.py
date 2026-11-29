@@ -31,7 +31,7 @@ IMG = RAIZ / "docs" / "img"
 SAIDA = RAIZ / "docs" / "entregas"
 
 LINK_GITHUB = "https://github.com/VitinP4/porta-comprimidos-mqtt"
-LINK_VIDEO = ""  # colar o link não listado do YouTube
+LINK_VIDEO = "https://youtu.be/zUB_uNMML2w"
 
 NOMES = {
     "A1": "A1_Introducao",

@@ -4,7 +4,8 @@ Projeto final da disciplina de IoT — Universidade Presbiteriana Mackenzie (EaD
 Tema alinhado à **ODS 3 – Saúde e bem-estar**: ajudar pessoas (principalmente idosos e pacientes crônicos) a tomar
 o remédio na hora certa e avisar um cuidador, pela internet, se a dose foi tomada ou esquecida.
 
-> Vídeo-demonstração: **[INSERIR LINK DO YOUTUBE]**
+> **Vídeo-demonstração:** https://youtu.be/zUB_uNMML2w
+> **Autor:** Victor Nascimento Arruda (TIA 10441622) · **Disciplina:** Objetos Inteligentes Conectados · **Professor:** Wallace Rodrigues de Santana
 
 ## Como funciona
 

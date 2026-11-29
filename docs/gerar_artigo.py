@@ -213,7 +213,7 @@ def carregar_medicoes():
 
 MED = carregar_medicoes()
 LINK_GITHUB = "https://github.com/VitinP4/porta-comprimidos-mqtt"
-LINK_VIDEO = ""   # preencher com o link não listado do YouTube
+LINK_VIDEO = "https://youtu.be/zUB_uNMML2w"
 
 
 def media(item: str) -> float | None:
