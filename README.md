@@ -129,7 +129,8 @@ Medições feitas em 29/11/2026 com o protótipo real, broker público `broker.h
 
 ![Tempos de resposta](resultados/tempos_resposta.png)
 
-Calibração do LDR no protótipo: luz ambiente ≈ 594, coberto 20–35 → `LIMIAR_ABRE = 300`, `LIMIAR_FECHA = 150`.
+Calibração do LDR no protótipo: luz ambiente ≈ 594 (dia) a 275 (fim de tarde), coberto 20–35 →
+`LIMIAR_ABRE = 150`, `LIMIAR_FECHA = 80`.
 
 Registros reais: [`resultados/log_ponte.txt`](resultados/log_ponte.txt) e
 [`resultados/log_cliente_mqtt.txt`](resultados/log_cliente_mqtt.txt).

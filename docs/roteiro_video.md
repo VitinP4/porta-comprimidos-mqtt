@@ -54,7 +54,7 @@ Publicar no YouTube como **NÃO LISTADO**.
 > "Este é o sensor, um LDR, que é um resistor que muda com a luz. Ele fica dentro da caixa de remédio:
 > com a tampa fechada fica escuro; quando a pessoa abre a tampa, entra luz. Ele está ligado num divisor
 > de tensão com este resistor de 10 quilo-ohms, entre o 5 volts e a entrada analógica A0. O Arduino lê
-> um valor de 0 a 1023: no claro deu em torno de 500 a 600, e tapado fica entre 20 e 35."
+> um valor de 0 a 1023: no claro deu entre uns 270 e 600, dependendo da luz, e tapado fica entre 20 e 35."
 
 (aponte o LED)
 > "Este é o primeiro atuador, um LED, ligado no pino digital 7 com um resistor de 220 ohms para limitar
@@ -92,8 +92,8 @@ Publicar no YouTube como **NÃO LISTADO**.
 ## PARTE 5 — O CÓDIGO (≈ 1 min 15 s) · mostrar: porta_comprimidos.ino e depois ponte_mqtt.py
 
 (no firmware, role até `LIMIAR_ABRE`)
-> "No código do Arduino, aqui estão os limites do sensor: acima de 300 a tampa está aberta, abaixo de
-> 150 está fechada. Esses dois limites diferentes são uma histerese, para o estado não ficar oscilando."
+> "No código do Arduino, aqui estão os limites do sensor: acima de 150 a tampa está aberta, abaixo de
+> 80 está fechada. Esses dois limites diferentes são uma histerese, para o estado não ficar oscilando."
 
 (role até a função `lerSensor`)
 > "A função lerSensor lê o LDR a cada 20 milissegundos. Se a tampa abriu durante o alarme, ele para o
