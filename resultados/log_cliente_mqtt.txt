@@ -1,0 +1,13 @@
+[14:03:40.233] mackenzie/portacomprimidos/caixa01/status  online
+[14:03:40.233] mackenzie/portacomprimidos/caixa01/info  {"dispositivo": "PORTA_COMPRIMIDOS", "versao": "1.0", "t_ponte": 1795971812.1617057}
+[14:03:40.234] mackenzie/portacomprimidos/caixa01/telemetria  {"adc": 596, "tampa": "aberta", "alarme": false, "led": false, "buzzer": false, "t_ponte": 1795971816.7554007}
+[14:03:41.974] mackenzie/portacomprimidos/caixa01/telemetria  {"adc": 596, "tampa": "aberta", "alarme": false, "led": false, "buzzer": false, "t_ponte": 1795971821.7600324}
+[14:03:43.204] mackenzie/portacomprimidos/caixa01/cmd  {"id": "demo0001", "comando": "ALARME_ON"}
+[14:03:43.682] mackenzie/portacomprimidos/caixa01/ack  {"id": "demo0001", "comando": "ALARME_ON", "ok": true, "t_ponte": 1795971823.3867362}
+[14:03:46.991] mackenzie/portacomprimidos/caixa01/telemetria  {"adc": 598, "tampa": "aberta", "alarme": true, "led": true, "buzzer": true, "t_ponte": 1795971826.7608805}
+[14:03:47.402] mackenzie/portacomprimidos/caixa01/cmd  {"id": "demo0002", "comando": "ALARME_OFF"}
+[14:03:47.914] mackenzie/portacomprimidos/caixa01/ack  {"id": "demo0002", "comando": "ALARME_OFF", "ok": true, "t_ponte": 1795971827.521971}
+[14:03:49.244] mackenzie/portacomprimidos/caixa01/cmd  STATUS
+[14:03:49.758] mackenzie/portacomprimidos/caixa01/telemetria  {"adc": 598, "tampa": "aberta", "alarme": false, "led": false, "buzzer": false, "t_ponte": 1795971829.3751984}
+[14:03:49.961] mackenzie/portacomprimidos/caixa01/ack  {"id": "e2ef782a", "comando": "STATUS", "ok": true, "t_ponte": 1795971829.3758693}
+[14:03:52.010] mackenzie/portacomprimidos/caixa01/telemetria  {"adc": 597, "tampa": "aberta", "alarme": false, "led": false, "buzzer": false, "t_ponte": 1795971831.7635465}

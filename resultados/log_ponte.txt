@@ -1,0 +1,116 @@
+[14:01:29.648] Serial aberta em COM4 (57600 bps)
+[14:01:29.653] Tópico base: mackenzie/portacomprimidos/caixa01  (Ctrl+C para sair)
+[14:01:29.763] serial -> MQTT: mackenzie/portacomprimidos/caixa01/info {'dispositivo': 'PORTA_COMPRIMIDOS', 'versao': '1.0', 't_ponte': 1795971689.7621932}
+[14:01:29.763] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 601, 'tampa': 'aberta', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971689.7633712}
+[14:01:30.241] Conectado ao broker broker.hivemq.com:1883
+[14:01:30.241] Assinando mackenzie/portacomprimidos/caixa01/cmd
+[14:01:34.346] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 601, 'tampa': 'aberta', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971694.3465636}
+[14:01:37.246] MQTT -> serial: CMD,7b203fed,LED_ON
+[14:01:37.467] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '7b203fed', 'comando': 'LED_ON', 'ok': True, 't_ponte': 1795971697.4673572}
+[14:01:39.351] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 602, 'tampa': 'aberta', 'alarme': False, 'led': True, 'buzzer': False, 't_ponte': 1795971699.3512633}
+[14:01:39.360] MQTT -> serial: CMD,9b416a61,LED_OFF
+[14:01:39.583] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '9b416a61', 'comando': 'LED_OFF', 'ok': True, 't_ponte': 1795971699.5832248}
+[14:01:41.528] MQTT -> serial: CMD,ef4a2c49,LED_ON
+[14:01:41.647] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'ef4a2c49', 'comando': 'LED_ON', 'ok': True, 't_ponte': 1795971701.6475737}
+[14:01:43.621] MQTT -> serial: CMD,4a1ff10c,LED_OFF
+[14:01:43.800] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '4a1ff10c', 'comando': 'LED_OFF', 'ok': True, 't_ponte': 1795971703.8000772}
+[14:01:44.349] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 601, 'tampa': 'aberta', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971704.3495433}
+[14:01:45.848] MQTT -> serial: CMD,1f68f9ee,LED_ON
+[14:01:45.995] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '1f68f9ee', 'comando': 'LED_ON', 'ok': True, 't_ponte': 1795971705.9948783}
+[14:01:47.976] MQTT -> serial: CMD,af638d66,LED_OFF
+[14:01:48.162] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'af638d66', 'comando': 'LED_OFF', 'ok': True, 't_ponte': 1795971708.162544}
+[14:01:49.351] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 600, 'tampa': 'aberta', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971709.3511236}
+[14:01:50.247] MQTT -> serial: CMD,1ed8ddf6,LED_ON
+[14:01:50.434] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '1ed8ddf6', 'comando': 'LED_ON', 'ok': True, 't_ponte': 1795971710.434447}
+[14:01:52.403] MQTT -> serial: CMD,d10499ea,LED_OFF
+[14:01:52.611] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'd10499ea', 'comando': 'LED_OFF', 'ok': True, 't_ponte': 1795971712.611421}
+[14:01:54.352] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 600, 'tampa': 'aberta', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971714.3523102}
+[14:01:54.553] MQTT -> serial: CMD,418d8a66,BUZZER_ON
+[14:01:54.686] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '418d8a66', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971714.685685}
+[14:01:55.967] serial -> MQTT: mackenzie/portacomprimidos/caixa01/sensor/tampa {'adc': 131, 'millis_arduino': 26620, 't_ponte': 1795971715.9671724, 'estado': 'fechada'}
+[14:01:56.744] MQTT -> serial: CMD,be2b5088,BUZZER_OFF
+[14:01:56.951] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'be2b5088', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971716.9510672}
+[14:01:58.853] MQTT -> serial: CMD,d7c0602d,BUZZER_ON
+[14:01:59.030] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'd7c0602d', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971719.029871}
+[14:01:59.353] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 3, 'tampa': 'fechada', 'alarme': False, 'led': False, 'buzzer': True, 't_ponte': 1795971719.3530335}
+[14:02:01.003] MQTT -> serial: CMD,842404eb,BUZZER_OFF
+[14:02:01.200] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '842404eb', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971721.1997929}
+[14:02:03.048] MQTT -> serial: CMD,8bee115d,BUZZER_ON
+[14:02:03.246] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '8bee115d', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971723.2460938}
+[14:02:04.354] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 3, 'tampa': 'fechada', 'alarme': False, 'led': False, 'buzzer': True, 't_ponte': 1795971724.3536901}
+[14:02:05.304] MQTT -> serial: CMD,97fd5ca8,BUZZER_OFF
+[14:02:05.447] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '97fd5ca8', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971725.4475272}
+[14:02:07.557] MQTT -> serial: CMD,61de5d52,BUZZER_ON
+[14:02:07.737] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '61de5d52', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971727.7366111}
+[14:02:09.347] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 5, 'tampa': 'fechada', 'alarme': False, 'led': False, 'buzzer': True, 't_ponte': 1795971729.3471045}
+[14:02:09.811] MQTT -> serial: CMD,4f71235a,BUZZER_OFF
+[14:02:10.002] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '4f71235a', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971730.0018957}
+[14:02:14.350] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 6, 'tampa': 'fechada', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971734.3506007}
+[14:02:18.822] MQTT -> serial: CMD,937489c8,BUZZER_ON
+[14:02:19.023] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '937489c8', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971739.0236106}
+[14:02:19.133] MQTT -> serial: CMD,ab4914e3,BUZZER_OFF
+[14:02:19.349] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 2, 'tampa': 'fechada', 'alarme': False, 'led': False, 'buzzer': True, 't_ponte': 1795971739.3496394}
+[14:02:19.350] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'ab4914e3', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971739.350011}
+[14:02:23.430] MQTT -> serial: CMD,be54e81e,BUZZER_ON
+[14:02:23.568] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'be54e81e', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971743.567792}
+[14:02:23.739] MQTT -> serial: CMD,368041f6,BUZZER_OFF
+[14:02:23.897] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '368041f6', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971743.897216}
+[14:02:24.106] MQTT -> serial: CMD,12cb3ab6,BUZZER_ON
+[14:02:24.236] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '12cb3ab6', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971744.2359343}
+[14:02:24.349] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 8, 'tampa': 'fechada', 'alarme': False, 'led': False, 'buzzer': True, 't_ponte': 1795971744.3492506}
+[14:02:24.353] MQTT -> serial: CMD,6de995a5,BUZZER_OFF
+[14:02:24.568] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '6de995a5', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971744.5686455}
+[14:02:24.972] serial -> MQTT: mackenzie/portacomprimidos/caixa01/sensor/tampa {'adc': 382, 'millis_arduino': 55620, 't_ponte': 1795971744.9720345, 'estado': 'aberta'}
+[14:02:29.352] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 594, 'tampa': 'aberta', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971749.3518548}
+[14:02:29.581] MQTT -> serial: CMD,81043ca1,BUZZER_ON
+[14:02:29.806] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '81043ca1', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971749.8058696}
+[14:02:29.882] MQTT -> serial: CMD,646e071e,BUZZER_OFF
+[14:02:30.039] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '646e071e', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971750.0387976}
+[14:02:31.356] serial -> MQTT: mackenzie/portacomprimidos/caixa01/sensor/tampa {'adc': 104, 'millis_arduino': 62000, 't_ponte': 1795971751.3560905, 'estado': 'fechada'}
+[14:02:34.183] MQTT -> serial: CMD,76fa74c6,BUZZER_ON
+[14:02:34.352] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 6, 'tampa': 'fechada', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971754.352252}
+[14:02:34.466] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '76fa74c6', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971754.4658065}
+[14:02:34.490] MQTT -> serial: CMD,d1229272,BUZZER_OFF
+[14:02:34.690] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'd1229272', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971754.6898363}
+[14:02:34.807] MQTT -> serial: CMD,a526aea9,BUZZER_ON
+[14:02:35.019] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'a526aea9', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971755.018823}
+[14:02:35.162] MQTT -> serial: CMD,ce0fd15d,BUZZER_OFF
+[14:02:35.349] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'ce0fd15d', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971755.3491979}
+[14:02:35.656] serial -> MQTT: mackenzie/portacomprimidos/caixa01/sensor/tampa {'adc': 488, 'millis_arduino': 66300, 't_ponte': 1795971755.6559954, 'estado': 'aberta'}
+[14:02:39.350] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 599, 'tampa': 'aberta', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971759.3500607}
+[14:02:40.429] MQTT -> serial: CMD,3fc32902,BUZZER_ON
+[14:02:40.636] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '3fc32902', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971760.6366103}
+[14:02:40.736] MQTT -> serial: CMD,16307c5d,BUZZER_OFF
+[14:02:40.869] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '16307c5d', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971760.8695002}
+[14:02:41.814] serial -> MQTT: mackenzie/portacomprimidos/caixa01/sensor/tampa {'adc': 105, 'millis_arduino': 72460, 't_ponte': 1795971761.814045, 'estado': 'fechada'}
+[14:02:44.358] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 19, 'tampa': 'fechada', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971764.3572118}
+[14:02:45.037] MQTT -> serial: CMD,e9c1c8aa,BUZZER_ON
+[14:02:45.232] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'e9c1c8aa', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971765.2326221}
+[14:02:45.346] MQTT -> serial: CMD,034d4899,BUZZER_OFF
+[14:02:45.567] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '034d4899', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971765.566975}
+[14:02:45.712] MQTT -> serial: CMD,5441c3ba,BUZZER_ON
+[14:02:45.905] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '5441c3ba', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971765.9053855}
+[14:02:46.163] MQTT -> serial: CMD,c1e643cc,BUZZER_OFF
+[14:02:46.173] serial -> MQTT: mackenzie/portacomprimidos/caixa01/sensor/tampa {'adc': 443, 'millis_arduino': 76820, 't_ponte': 1795971766.1731725, 'estado': 'aberta'}
+[14:02:46.290] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'c1e643cc', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971766.2902358}
+[14:02:49.356] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 598, 'tampa': 'aberta', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971769.3559208}
+[14:02:51.284] MQTT -> serial: CMD,80070626,BUZZER_ON
+[14:02:51.422] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '80070626', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971771.4221458}
+[14:02:51.489] MQTT -> serial: CMD,ed0f45a6,BUZZER_OFF
+[14:02:51.641] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'ed0f45a6', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971771.641341}
+[14:02:52.439] serial -> MQTT: mackenzie/portacomprimidos/caixa01/sensor/tampa {'adc': 139, 'millis_arduino': 83080, 't_ponte': 1795971772.4394548, 'estado': 'fechada'}
+[14:02:54.349] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 21, 'tampa': 'fechada', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971774.3493178}
+[14:02:55.791] MQTT -> serial: CMD,0218d1af,BUZZER_ON
+[14:02:55.969] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '0218d1af', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971775.9696507}
+[14:02:56.097] MQTT -> serial: CMD,d9e4f9fc,BUZZER_OFF
+[14:02:56.307] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'd9e4f9fc', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971776.3071458}
+[14:02:56.468] MQTT -> serial: CMD,ec8d15dd,BUZZER_ON
+[14:02:56.628] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'ec8d15dd', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971776.6279085}
+[14:02:56.916] MQTT -> serial: CMD,1cc10fae,BUZZER_OFF
+[14:02:56.968] serial -> MQTT: mackenzie/portacomprimidos/caixa01/sensor/tampa {'adc': 403, 'millis_arduino': 87620, 't_ponte': 1795971776.96818, 'estado': 'aberta'}
+[14:02:57.087] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '1cc10fae', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971777.0869133}
+[14:02:59.357] serial -> MQTT: mackenzie/portacomprimidos/caixa01/telemetria {'adc': 599, 'tampa': 'aberta', 'alarme': False, 'led': False, 'buzzer': False, 't_ponte': 1795971779.3567598}
+[14:03:02.036] MQTT -> serial: CMD,e6e56290,BUZZER_ON
+[14:03:02.169] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': 'e6e56290', 'comando': 'BUZZER_ON', 'ok': True, 't_ponte': 1795971782.1696498}
+[14:03:02.343] MQTT -> serial: CMD,1a8e01c5,BUZZER_OFF
+[14:03:02.509] serial -> MQTT: mackenzie/portacomprimidos/caixa01/ack {'id': '1a8e01c5', 'comando': 'BUZZER_OFF', 'ok': True, 't_ponte': 1795971782.5083122}

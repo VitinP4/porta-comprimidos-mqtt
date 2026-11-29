@@ -1,0 +1,13 @@
+num,sensor_atuador,tempo_ms,ida_e_volta_ms,data_hora,modo
+1,LED (atuador),448.6,637.0,2026-11-29T14:01:37,real
+2,LED (atuador),340.9,650.0,2026-11-29T14:01:41,real
+3,LED (atuador),387.5,658.1,2026-11-29T14:01:45,real
+4,LED (atuador),423.7,650.3,2026-11-29T14:01:50,real
+1,Buzzer (atuador),341.0,719.8,2026-11-29T14:01:54,real
+2,Buzzer (atuador),416.5,649.6,2026-11-29T14:01:58,real
+3,Buzzer (atuador),378.0,695.8,2026-11-29T14:02:02,real
+4,Buzzer (atuador),418.6,753.4,2026-11-29T14:02:07,real
+1,LDR (sensor),200.5,,2026-11-29T14:02:25,real
+2,LDR (sensor),268.1,,2026-11-29T14:02:35,real
+3,LDR (sensor),503.3,,2026-11-29T14:02:46,real
+4,LDR (sensor),460.5,,2026-11-29T14:02:57,real
