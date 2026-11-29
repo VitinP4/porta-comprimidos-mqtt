@@ -212,7 +212,7 @@ def carregar_medicoes():
 
 
 MED = carregar_medicoes()
-LINK_GITHUB = ""  # preenchido após publicar o repositório
+LINK_GITHUB = "https://github.com/VitinP4/porta-comprimidos-mqtt"
 LINK_VIDEO = ""   # preencher com o link não listado do YouTube
 
 
