@@ -38,9 +38,10 @@ const uint8_t PINO_BUZZER = 8;
 // ---- Calibração do LDR (valores brutos do ADC 0..1023) ----
 // Ajuste com o monitor serial: veja o campo <adc> das linhas TEL com a tampa
 // aberta e fechada e coloque os limites entre os dois valores.
-// Calibração medida (29/11/2026): caixa aberta/luz do quarto ≈ 594; fechada/escuro ≈ 20–35.
-const int LIMIAR_ABRE = 300;   // acima disso -> tampa aberta
-const int LIMIAR_FECHA = 150;  // abaixo disso -> tampa fechada (histerese)
+// Calibração medida (29/11/2026): luz do dia ≈ 594, fim de tarde ≈ 275; tampado/escuro ≈ 20–35.
+// Limites baixos para funcionar também com pouca luz.
+const int LIMIAR_ABRE = 150;   // acima disso -> tampa aberta
+const int LIMIAR_FECHA = 80;   // abaixo disso -> tampa fechada (histerese)
 
 // ---- Tempos ----
 const unsigned long PERIODO_LEITURA_MS = 20;      // amostragem do LDR

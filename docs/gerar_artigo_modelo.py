@@ -416,8 +416,8 @@ def materiais_e_metodos(a: Artigo, n: int, media: dict) -> None:
         a.p("O firmware lê o LDR a cada 20 ms. Para evitar oscilações quando a luz está próxima do limite, é usada "
             "histerese com dois limiares: a tampa é considerada aberta quando a leitura ultrapassa LIMIAR_ABRE e fechada "
             "quando fica abaixo de LIMIAR_FECHA. Na calibração do protótipo, com luz ambiente (tampa aberta) o conversor "
-            "indicou cerca de 594 e, com o sensor coberto (tampa fechada), entre 20 e 35; por isso foram adotados "
-            "LIMIAR_ABRE = 300 e LIMIAR_FECHA = 150, com ampla margem para ambientes menos iluminados.")
+            "indicou cerca de 594 durante o dia e 275 no fim da tarde, e, com o sensor coberto (tampa fechada), entre 20 e "
+            "35; por isso foram adotados LIMIAR_ABRE = 150 e LIMIAR_FECHA = 80, que funcionam também com pouca luz.")
         a.p("O lembrete é iniciado pelo comando ALARME_ON, enviado pela ponte nos horários agendados ou pelo cuidador via "
             "MQTT. Durante o alarme, o LED e o buzzer alternam entre ligado e desligado a cada 500 ms. Se a tampa é aberta, "
             "o alarme é encerrado e o evento DOSE,TOMADA é emitido; se passam 10 minutos sem abertura, o alarme é "
@@ -555,7 +555,7 @@ def resultados_e_conclusoes(a: Artigo, med: dict, media: dict, m_atu: float | No
         ("Tema inicial sem relação com saúde.", "A proposta de iluminação automática foi reformulada para o porta-comprimidos, alinhado à ODS 3."),
         ("Arduino Uno sem interface de rede.", "Foi criada a ponte serial-USB ⇄ MQTT em Python."),
         ("Placa não gravava (\"dispositivo não está funcionando\").", "Os drivers CH340 3.9 e 4.0 instalados pelo Windows eram incompatíveis com o chip da placa compatível; foi instalada a versão 3.5.2019.1 do Catálogo do Microsoft Update."),
-        ("Limiar do LDR próximo da luz ambiente.", "Com limiar 600 e leitura ambiente de 594 havia detecções indevidas; após medir claro e escuro, os limiares passaram a 300 e 150."),
+        ("Limiar do LDR próximo da luz ambiente.", "Com limiar 600 e leitura ambiente de 594 havia detecções indevidas; após medir claro (594 de dia, 275 no fim da tarde) e escuro (20 a 35), os limiares passaram a 150 e 80."),
         ("Caractere perdido na serial a 115200 bps.", "A velocidade foi reduzida para 57600 bps, de menor erro de clock no ATmega328P; em 300 comandos seguidos, as 605 linhas recebidas foram válidas."),
         ("Medir latência entre relógios diferentes.", "Medição no mesmo computador e ACK enviado só após o acionamento do atuador."),
     ):
